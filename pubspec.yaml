@@ -1,0 +1,55 @@
+name: saham_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: 
+    sdk: flutter
+ 
+  
+  # مكتبة خرائط جوجل
+  google_maps_flutter: ^2.5.3 
+  
+  # مكتبة التعامل مع الإحداثيات (مهمة لخرائط جوجل وفلاتر)
+  latlong2: ^0.9.1
+  
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  confetti: ^0.7.0
+  image_picker: ^1.0.7
+  
+  record: 4.4.4        # ✅ لتسجيل الصوت
+  path_provider: ^2.1.2   # ✅ لحفظ الملف المؤقت
+  permission_handler: ^11.3.0 # ✅ لطلب صلاحية المايكروفون
+  audioplayers: ^6.0.0    # ✅ لتشغيل الصوت (موجودة سابقاً أو أضفها)
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+ 
+  assets:
+    - assets/images/
+
+  
+  #fonts:
+   
+   # - family: Norsal
+      #fonts:
+       # - asset: assets/fonts/Norsal-Regular.ttf
+       # - asset: assets/fonts/Norsal-Bold.ttf
+       #   weight: 700
+
+     
