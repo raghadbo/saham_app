@@ -73,14 +73,14 @@ class PackagesScreen extends StatelessWidget {
               Row(
                 children: [
                   Container(
-                    width: 40, //
-                    height: 40, //
-                    padding: const EdgeInsets.all(10), //
+                    width: 40,
+                    height: 40,
+                    padding: const EdgeInsets.all(10),
                     decoration: BoxDecoration(
-                      color: const Color(0xFFFBFBFB), // Fill
-                      shape: BoxShape.circle, // دائرة
+                      color: const Color(0xFFFBFBFB),
+                      shape: BoxShape.circle,
                       border: Border.all(
-                        color: const Color(0xFFF5F5F5), // Stroke
+                        color: const Color(0xFFF5F5F5),
                         width: 1,
                       ),
                     ),

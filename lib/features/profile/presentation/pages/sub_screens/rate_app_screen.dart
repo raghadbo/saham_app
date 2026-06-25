@@ -6,7 +6,6 @@ class RateAppScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // بيانات وهمية
     final List<Map<String, dynamic>> reviews = [
       {
         "name": "يوسف محمد",

@@ -14,7 +14,6 @@ class _OnboardingPageState extends State<OnboardingPage> {
   final PageController _pageController = PageController();
   int _currentIndex = 0;
 
-  // البيانات
   final List<Map<String, dynamic>> _onboardingData = [
     {
       "backgroundImage": "assets/images/background_onboarding.png",

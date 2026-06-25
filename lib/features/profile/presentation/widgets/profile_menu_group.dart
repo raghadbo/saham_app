@@ -27,7 +27,7 @@ class ProfileMenuGroup extends StatelessWidget {
         ],
         Container(
           decoration: BoxDecoration(
-            color: const Color(0xFFF8F8F8), //
+            color: const Color(0xFFF8F8F8),
             borderRadius: BorderRadius.circular(16),
           ),
           padding: const EdgeInsets.symmetric(vertical: 8),

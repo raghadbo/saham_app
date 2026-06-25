@@ -1,16 +1,17 @@
-# saham_app
+# SAHAM App
 
-A new Flutter project.
+A cross-platform mobile application for e-scooter services, built with Flutter. This project focuses on delivering a smooth UI/UX experience and follows **Clean Architecture** principles to ensure high scalability and maintainability.
 
-## Getting Started
+## Project Structure
+The project is organized using a Feature-based Clean Architecture approach inside the `lib/` directory:
 
-This project is a starting point for a Flutter application.
+* **`app/`**: Contains the introductory and welcome screens (Splash, Onboarding, Welcome).
+* **`core/`**: Houses centralized configurations shared across the app (Constants, Network, Routing, Utils).
+* **`features/`**: The core features of the application (Authentication, Home Map, Profile, Barcode, Packages). Each feature is divided into independent layers (`data`, `domain`, `presentation`) and utilizes the **BLoC** pattern for state management.
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements & Build
+* **Architecture & State Management:** Built utilizing Clean Architecture and the BLoC pattern.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Note for Reviewers
+* **Work in Progress:** Some core structures (such as the centralized `AppColors` file in `core/constants`) have been architecturally established and are scheduled to be fully integrated with the UI screens during the upcoming refactoring phases.

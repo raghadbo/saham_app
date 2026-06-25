@@ -93,8 +93,8 @@ class HowToRideScreen extends StatelessWidget {
                     ),
                     const Spacer(),
                     SizedBox(
-                      width: 335, //
-                      height: 56, //
+                      width: 335,
+                      height: 56,
                       child: ElevatedButton(
                         onPressed: () => Navigator.pop(context),
                         style: ElevatedButton.styleFrom(

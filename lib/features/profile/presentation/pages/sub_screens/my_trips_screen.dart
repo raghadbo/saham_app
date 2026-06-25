@@ -64,7 +64,7 @@ class MyTripsScreen extends StatelessWidget {
                       "Scooter #12",
                       style: TextStyle(
                         fontFamily: "Norsal",
-                        fontSize: 15, //
+                        fontSize: 15,
                         fontWeight: FontWeight.w600,
                         color: Color(0xFF111111),
                       ),
@@ -80,7 +80,7 @@ class MyTripsScreen extends StatelessWidget {
                             "92%",
                             style: TextStyle(
                               fontFamily: "Norsal",
-                              fontSize: 9, //
+                              fontSize: 9,
                               fontWeight: FontWeight.w500,
                               color: Color(0xFF8286AB),
                             ),
@@ -115,7 +115,7 @@ class MyTripsScreen extends StatelessWidget {
                               const SizedBox(width: 2),
                               Image.asset(
                                 "assets/images/saudi_riyal_symbol.png",
-                                height: 8, // حجم صغير يناسب النص 9px
+                                height: 8,
                                 fit: BoxFit.contain,
                                 color: const Color(0xFF8286AB),
                               ),
@@ -144,9 +144,9 @@ class MyTripsScreen extends StatelessWidget {
                             "22",
                             style: TextStyle(
                               fontFamily: "Norsal",
-                              fontSize: 14, //
+                              fontSize: 14,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xFF26A9E0), //
+                              color: Color(0xFF26A9E0),
                             ),
                           ),
                           const SizedBox(width: 4),

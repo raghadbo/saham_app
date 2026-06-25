@@ -77,7 +77,7 @@ class StatCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 99, //
+      height: 99,
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: bgColor,
@@ -129,7 +129,7 @@ class StatCard extends StatelessWidget {
               Text(
                 value,
                 style: TextStyle(
-                  fontSize: 18, //
+                  fontSize: 18,
                   fontWeight: FontWeight.w500,
                   fontFamily: 'Norsal',
                   height: 20 / 18,

@@ -187,7 +187,7 @@ class ImportantInstructionsScreen extends StatelessWidget {
                   title,
                   style: const TextStyle(
                     fontFamily: 'Norsal',
-                    fontSize: 12, //
+                    fontSize: 12,
                     fontWeight: FontWeight.bold,
                     color: Color(0xFF212121),
                   ),
@@ -197,7 +197,7 @@ class ImportantInstructionsScreen extends StatelessWidget {
                   subtitle,
                   style: const TextStyle(
                     fontFamily: 'Norsal',
-                    fontSize: 9, //
+                    fontSize: 9,
                     fontWeight: FontWeight.w400,
                     color: Color(0xFF8286AB),
                   ),

@@ -73,7 +73,7 @@ class AboutAppScreen extends StatelessWidget {
                     const SizedBox(height: 10),
                     const Text(
                       "تمكين المستخدم من استئجار سكوتر كهربائي بسهولة، تشغيله عبر QR، إدارة باقاته، وتتبع الرحلة والمشتريات. تمكين المستخدم من استئجار سكوتر كهربائي بسهولة، تشغيله عبر QR، إدارة باقاته، وتتبع الرحلة والمشتريات.",
-                      textAlign: TextAlign.right, // ✅ ضبط اتجاه النص
+                      textAlign: TextAlign.right,
                       style: TextStyle(
                         fontFamily: 'Norsal',
                         fontSize: 12,
@@ -153,7 +153,7 @@ class AboutAppScreen extends StatelessWidget {
                       style: TextStyle(
                         fontFamily: 'Norsal',
                         fontSize: 18,
-                        fontWeight: FontWeight.w600, // ✅ SemiBold
+                        fontWeight: FontWeight.w600,
                         color: Color(0xFF004F70),
                       ),
                     ),
